@@ -1,0 +1,6 @@
+gradio==5.50.0
+numpy
+opencv-python
+pydicom
+scikit-image
+torch
